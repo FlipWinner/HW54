@@ -1,0 +1,25 @@
+.slot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+}
+
+.slot button {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #555;
+    border-radius: 5px;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #e0e0e0;
+    color: transparent;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.slot .clicked-slot {
+    background-color: #c9e6ff;
+    border-color: #333;
+    color: #333;
+}
